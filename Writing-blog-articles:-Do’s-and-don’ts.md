@@ -1,8 +1,9 @@
 Use this checklist to guide your writing and editing work.
 
-# Overall tone
+# Overall tone and language level
 - DO use a conversational tone
 - DO write directly to the reader (“you” “your”)
+- Do write in plain language - aim for grade 10 Fleish-Kincaid level (use a tool to verify)
 - DO respect the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html)
 
 # Talking about ourselves
