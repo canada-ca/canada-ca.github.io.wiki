@@ -59,6 +59,7 @@
 - Cite evidence & experience always, esp. our own data, lessons learned 
 - Advice not rules - write in terms of examples of how we did X to solve problem/issue/challenge Y, rather than "you must do..." 
 - Use pair writing, timeboxing and trading off to keep moving
+- Follow our [[writing do's and don't's|Writing-blog-articles:-Do’s-and-don’ts]]
 
 ## Sharing blog posts
 - DO share articles via your own social media accounts if you wish 
