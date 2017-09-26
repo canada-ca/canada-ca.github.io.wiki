@@ -9,7 +9,7 @@ Use this checklist to guide your writing and editing work.
 # Talking about ourselves
 - DO refer to our team informally – e.g. “the Canada.ca team at TBS”
 - DO write in terms of the team - "we did...", "the team observed..."
-- DO mention line depts. we work with
+- DO mention line depts. we work with - they are also part of the team!
 - DON’T single out people by name (until we sort out if that’s kosher)
 
 # Images and multimedia
