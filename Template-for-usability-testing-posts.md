@@ -19,6 +19,9 @@ Describe what we did in response (usually a mix of column e and column h). If ch
 <!--- to insert an image, upload the picture file to the images folder, then reference it using the following syntax --->
 <img class="img-responsive" alt="Sample placeholder image" src="/images/sample-echantillon-685x458px.png">
 
+It should appear as the following:
+![Sample placeholder image](/images/sample-echantillon-685x458px.png).
+
 ## Design recommendation
 
 Single-sentence summary - use this kind of structure: When you’re building \[template or pattern\], this \[restate the change\] should help address \[restate the problem\].
