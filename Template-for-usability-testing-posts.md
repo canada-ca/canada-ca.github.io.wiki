@@ -23,9 +23,9 @@ Describe what we did in response (usually a mix of column e and column h). If ch
 
 Single-sentence summary - use this kind of structure: When you’re building \[template or pattern\], this \[restate the change\] should help address \[restate the problem\].
 
-## Contact us
+## What do you think?
 
-Want to know more? Email us at ux.eu@tbs-sct.gc.ca
+We want to hear from you! You can post tweets using the hashtag #Canadadotca or send us an email at ux.eu@tbs-sct.gc.ca.
 
 ## Explore further
 
