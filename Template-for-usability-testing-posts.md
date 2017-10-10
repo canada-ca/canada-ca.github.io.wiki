@@ -25,7 +25,7 @@ Single-sentence summary - use this kind of structure: When you’re building \[t
 
 ## What do you think?
 
-We want to hear from you! You can post tweets using the hashtag #Canadadotca or send us an email at ux.eu@tbs-sct.gc.ca.
+We want to hear from you! You can post tweets using the hashtag #Canadadotca or email us at ux.eu@tbs-sct.gc.ca.
 
 ## Explore further
 
