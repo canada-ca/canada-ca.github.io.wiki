@@ -1,3 +1,4 @@
+# What do the different labels do?
 
 layout: post
 
@@ -10,9 +11,6 @@ date:   2017-08-17
 categories: category
 
 lang: en
-
-
-Hello Canada!  Bonjour Canada! 
 
 
 
