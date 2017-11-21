@@ -6,7 +6,7 @@ title: This is the title of the article as would appear in the blog
 
 gradelevel: Must contain a number only
 
-ref: A unique article ID that is the same for both fr/en **must be paired, or English/French switch in the top right doesn't show**
+ref: A unique article ID that is the same for both fr/en, **must be paired, or English/French switch in the top right doesn't show**
 
 date: 2017-08-17 **this is the date that is pulled for the article information**
 
