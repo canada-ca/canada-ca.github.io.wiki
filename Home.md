@@ -7,3 +7,5 @@ When writing or editing articles, use the [[do's and don't's|Writing-blog-articl
 Want to read the blog? Head on over to [canada-ca.github.io](https://canada-ca.github.io/)
 
 Need to learn to use the headmatter tags? [Find out here](https://github.com/canada-ca/canada-ca.github.io/wiki/Markdown-tutorial)
+
+How do I make thumbnails appear?
