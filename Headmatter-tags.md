@@ -1,3 +1,5 @@
+blog posts require a specific set of metadata to work properly. Follow these instructions when publishing.
+
 # What do the different labels do?
 
 layout: always set to **post**
