@@ -8,4 +8,4 @@ Want to read the blog? Head on over to [canada-ca.github.io](https://canada-ca.g
 
 Need to learn to use the headmatter tags? [Find out here](https://github.com/canada-ca/canada-ca.github.io/wiki/Markdown-tutorial)
 
-How do I make thumbnails appear? [Follow the steps here] (https://github.com/canada-ca/canada-ca.github.io/wiki/Making-thumbnails)
+How do I make thumbnails appear? [Follow the steps here](https://github.com/canada-ca/canada-ca.github.io/wiki/Making-thumbnails)
