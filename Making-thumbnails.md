@@ -1,3 +1,5 @@
+To ensure a new article appears correctly on the home page of the Canada.ca blog, you need to set up the thumbnail image that will accompany the link to the post.
+
 # How to setup thumbnails
 
 1. Resize your thumbnail to 520 wide x 296 high* We're working to write something to auto-crop with Jekyll - Jennifer will resize for you if you don't have the tools.
