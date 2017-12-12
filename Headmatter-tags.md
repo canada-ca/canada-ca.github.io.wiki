@@ -2,7 +2,7 @@ blog posts require a specific set of metadata to work properly. Follow these ins
 
 # What do the different labels do?
 
-layout: always set to **post**
+layout: always set to **post** and **post_fr** for french until we fix the jekyll issue
 
 title: This is the title of the article as would appear in the blog
 
